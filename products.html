@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Bilal Mobile Shop</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-mobile-alt"></i> Bilal <span>Mobile</span>
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="cart-btn" onclick="toggleCart()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-toggle" onclick="toggleMenu()">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <h1>Our Products</h1>
+        <p>Latest smartphones, accessories & quality used phones</p>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="filters">
+                <select id="brandFilter">
+                    <option value="">All Brands</option>
+                    <option value="samsung">Samsung</option>
+                    <option value="apple">Apple</option>
+                    <option value="xiaomi">Xiaomi</option>
+                    <option value="infinix">Infinix</option>
+                    <option value="vivo">Vivo</option>
+                    <option value="oppo">Oppo</option>
+                </select>
+                <select id="conditionFilter">
+                    <option value="">New & Used</option>
+                    <option value="new">New Only</option>
+                    <option value="used">Used Only</option>
+                </select>
+                <select id="priceFilter">
+                    <option value="">All Prices</option>
+                    <option value="0-50000">Under 50,000</option>
+                    <option value="50000-100000">50,000 - 100,000</option>
+                    <option value="100000+">Above 100,000</option>
+                </select>
+                <input type="text" id="searchInput" placeholder="Search products..." style="flex:1;min-width:200px;">
+            </div>
+
+            <div class="product-grid" id="productGrid">
+                <!-- Samsung -->
+                <div class="product-card" data-brand="samsung" data-condition="new" data-price="189999">
+                    <div class="product-img"><span class="product-badge">New</span>📱</div>
+                    <div class="product-info">
+                        <h3>Samsung Galaxy S24</h3>
+                        <p class="product-specs">8GB • 256GB • 5G • 4000mAh</p>
+                        <div class="product-price">
+                            <span class="price">Rs. 189,999</span>
+                            <button class="add-cart-btn" onclick="addToCart('Samsung Galaxy S24', 189999, '📱')">Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-brand="samsung" data-condition="new" data-price="74999">
+                    <div class="product-img">📱</div>
+                    <div class="product-info">
+                        <h3>Samsung A55</h3>
+                        <p class="product-specs">8GB • 128GB • 5G • 5000mAh</p>
+                        <div class="product-price">
+                            <span class="price">Rs. 74,999</span>
+                            <button class="add-cart-btn" onclick="addToCart('Samsung A55', 74999, '📱')">Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-brand="samsung" data-condition="used" data-price="45000">
+                    <div class="product-img"><span class="product-badge">Used</span>📱</div>
+                    <div class="product-info">
+                        <h3>Samsung S21 (Used)</h3>
+                        <p class="product-specs">8GB • 128GB • Excellent Condition</p>
+                        <div class="product-price">
+                            <span class="price">Rs. 45,000</span>
+                            <button class="add-cart-btn" onclick="addToCart('Samsung S21 Used', 45000, '📱')">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Apple -->
+                <div class="product-card" data-brand="apple" data-condition="new" data-price="289999">
+                    <div class="product-img"><span class="product-badge">Hot</span>📱</div>
+                    <div class="product-info">
+                        <h3>iPhone 15 Pro</h3>
+                        <p class="product-specs">8GB • 256GB • A17 Pro • Titanium</p>
+                        <div class="product-price">
+                            <span class="price">Rs. 289,999</span>
+                            <button class="add-cart-btn" onclick="addToCart('iPhone 15 Pro', 289999, '📱')">Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-brand="apple" data-condition="new" data-price="199999">
+                    <div class="product-img">📱</div>
+                    <div class="product-info">
+                        <h3>iPhone 14</h3>
+                        <p class="product-specs">6GB • 128GB • A15 Bionic</p>
+                        <div class="product-price">
+                            <span class="price">Rs. 199,999</span>
+                            <button class="add-cart-btn" onclick="addToCart('iPhone 14', 199999, '📱')">Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-brand="apple" data-condition="used" data-price="95000">
+                    <div class="product-img"><span class="product-badge">Used</span>📱</div>
+                    <div class="product-info">
+                        <h3>iPhone 12 (Used)</h3>
+                        <p class="product-specs">4GB • 128GB • Battery 89%</p>
+                        <div class="product-price">
+                            <span class="price">Rs. 95,000</span>
+                            <button class="add-cart-btn" onclick="addToCart('iPhone 12 Used', 95000, '📱')">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Xiaomi -->
+                <div class="product-card" data-brand="xiaomi" data-condition="new" data-price="54999">
+                    <div class="product-img"><span class="product-badge">Sale</span>📱</div>
+                    <div class="product-info">
+                        <h3>Redmi Note 13 Pro</h3>
+                        <p class="product-specs">8GB • 256GB • 200MP • 5G</p>
+                        <div class="product-price">
+                            <span class="price">Rs. 54,999</span>
+                            <span class="old-price">62,999</span>
+                            <button class="add-cart-btn" onclick="addToCart('Redmi Note 13 Pro', 54999, '📱')">Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-brand="xiaomi" data-condition="new" data-price="32999">
+                    <div class="product-img">📱</div>
+                    <div class="product-info">
+                        <h3>Redmi 13C</h3>
+                        <p class="product-specs">6GB • 128GB • 50MP • 5000mAh</p>
+                        <div class="product-price">
+                            <span class="price">Rs. 32,999</span>
+                            <button class="add-cart-btn" onclick="addToCart('Redmi 13C', 32999, '📱')">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Infinix -->
+                <div class="product-card" data-brand="infinix" data-condition="new" data-price="42999">
+                    <div class="product-img">📱</div>
+                    <div class="product-info">
+                        <h3>Infinix Note 40</h3>
+                        <p class="product-specs">8GB • 256GB • 45W Charging</p>
+                        <div class="product-price">
+                            <span class="price">Rs. 42,999</span>
+                            <button class="add-cart-btn" onclick="addToCart('Infinix Note 40', 42999, '📱')">Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-brand="infinix" data-condition="new" data-price="27999">
+                    <div class="product-img">📱</div>
+                    <div class="product-info">
+                        <h3>Infinix Hot 40</h3>
+                        <p class="product-specs">8GB • 128GB • 50MP • 5000mAh</p>
+                        <div class="product-price">
+                            <span class="price">Rs. 27,999</span>
+                            <button class="add-cart-btn" onclick="addToCart('Infinix Hot 40', 27999, '📱')">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vivo & Oppo -->
+                <div class="product-card" data-brand="vivo" data-condition="new" data-price="64999">
+                    <div class="product-img">📱</div>
+                    <div class="product-info">
+                        <h3>Vivo V30</h3>
+                        <p class="product-specs">8GB • 256GB • 50MP • AMOLED</p>
+                        <div class="product-price">
+                            <span class="price">Rs. 64,999</span>
+                            <button class="add-cart-btn" onclick="addToCart('Vivo V30', 64999, '📱')">Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-brand="oppo" data-condition="new" data-price="58999">
+                    <div class="product-img">📱</div>
+                    <div class="product-info">
+                        <h3>Oppo Reno 11</h3>
+                        <p class="product-specs">8GB • 256GB • 50MP • 67W</p>
+                        <div class="product-price">
+                            <span class="price">Rs. 58,999</span>
+                            <button class="add-cart-btn" onclick="addToCart('Oppo Reno 11', 58999, '📱')">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Bilal Mobile Shop</h3>
+                    <p>Your trusted partner for smartphones, accessories and expert mobile repairing services.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Products</a>
+                    <a href="services.html">Services</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div>
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> +92 300 1234567</p>
+                    <p><i class="fas fa-envelope"></i> info@bilalmobileshop.com</p>
+                    <p><i class="fas fa-clock"></i> Mon - Sun: 10AM - 10PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Bilal Mobile Shop. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="overlay"></div>
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button onclick="toggleCart()" style="background:none;border:none;color:white;font-size:1.3rem;cursor:pointer;">&times;</button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span>Rs. 0</span>
+            </div>
+            <button class="btn btn-primary" style="width:100%;" onclick="showToast('Checkout feature coming soon!')">Checkout</button>
+        </div>
+    </div>
+
+    <a href="https://wa.me/923001234567" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Simple filter functionality
+        const brandFilter = document.getElementById('brandFilter');
+        const conditionFilter = document.getElementById('conditionFilter');
+        const priceFilter = document.getElementById('priceFilter');
+        const searchInput = document.getElementById('searchInput');
+        const products = document.querySelectorAll('.product-card');
+
+        function filterProducts() {
+            const brand = brandFilter.value;
+            const condition = conditionFilter.value;
+            const price = priceFilter.value;
+            const search = searchInput.value.toLowerCase();
+
+            products.forEach(card => {
+                const cardBrand = card.dataset.brand;
+                const cardCondition = card.dataset.condition;
+                const cardPrice = parseInt(card.dataset.price);
+                const cardName = card.querySelector('h3').textContent.toLowerCase();
+
+                let show = true;
+
+                if (brand && cardBrand !== brand) show = false;
+                if (condition && cardCondition !== condition) show = false;
+                if (search && !cardName.includes(search)) show = false;
+
+                if (price === '0-50000' && cardPrice > 50000) show = false;
+                if (price === '50000-100000' && (cardPrice < 50000 || cardPrice > 100000)) show = false;
+                if (price === '100000+' && cardPrice < 100000) show = false;
+
+                card.style.display = show ? 'block' : 'none';
+            });
+        }
+
+        brandFilter.addEventListener('change', filterProducts);
+        conditionFilter.addEventListener('change', filterProducts);
+        priceFilter.addEventListener('change', filterProducts);
+        searchInput.addEventListener('input', filterProducts);
+    </script>
+</body>
+</html>

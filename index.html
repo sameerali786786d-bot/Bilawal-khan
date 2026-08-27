@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilal Mobile Shop - Your Trusted Mobile Partner</title>
+    <meta name="description" content="Bilal Mobile Shop - Best smartphones, accessories & expert mobile repairing services in Pakistan.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-mobile-alt"></i> Bilal <span>Mobile</span>
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="cart-btn" onclick="toggleCart()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-toggle" onclick="toggleMenu()">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to <span>Bilal Mobile Shop</span></h1>
+            <p>Your Trusted Mobile Partner — Latest Smartphones, Genuine Accessories & Expert Repairing</p>
+            <div>
+                <a href="products.html" class="btn btn-primary">Shop Now</a>
+                <a href="services.html" class="btn btn-outline">Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section categories">
+        <div class="container">
+            <div class="section-title">
+                <h2>Shop by Category</h2>
+                <p>Everything you need for your mobile — all in one place</p>
+            </div>
+            <div class="category-grid">
+                <div class="category-card" onclick="location.href='products.html'">
+                    <div class="category-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>Smartphones</h3>
+                    <p>Latest Android & iPhone models at best prices</p>
+                </div>
+                <div class="category-card" onclick="location.href='products.html'">
+                    <div class="category-icon"><i class="fas fa-headphones"></i></div>
+                    <h3>Accessories</h3>
+                    <p>Cases, chargers, earbuds, power banks & more</p>
+                </div>
+                <div class="category-card" onclick="location.href='services.html'">
+                    <div class="category-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Repair Services</h3>
+                    <p>Screen, battery, software — expert technicians</p>
+                </div>
+                <div class="category-card" onclick="location.href='products.html'">
+                    <div class="category-icon"><i class="fas fa-sync-alt"></i></div>
+                    <h3>Used Phones</h3>
+                    <p>Quality checked used mobiles with warranty</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Products</h2>
+                <p>Hand-picked bestsellers just for you</p>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-badge">New</span>
+                        📱
+                    </div>
+                    <div class="product-info">
+                        <h3>Samsung Galaxy S24</h3>
+                        <p class="product-specs">8GB RAM • 256GB • 5G</p>
+                        <div class="product-price">
+                            <div>
+                                <span class="price">Rs. 189,999</span>
+                            </div>
+                            <button class="add-cart-btn" onclick="addToCart('Samsung Galaxy S24', 189999, '📱')">Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-badge">Hot</span>
+                        📱
+                    </div>
+                    <div class="product-info">
+                        <h3>iPhone 15 Pro</h3>
+                        <p class="product-specs">8GB RAM • 256GB • A17 Pro</p>
+                        <div class="product-price">
+                            <div>
+                                <span class="price">Rs. 289,999</span>
+                            </div>
+                            <button class="add-cart-btn" onclick="addToCart('iPhone 15 Pro', 289999, '📱')">Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        📱
+                    </div>
+                    <div class="product-info">
+                        <h3>Xiaomi Redmi Note 13</h3>
+                        <p class="product-specs">8GB RAM • 128GB • 108MP</p>
+                        <div class="product-price">
+                            <div>
+                                <span class="price">Rs. 54,999</span>
+                                <span class="old-price">59,999</span>
+                            </div>
+                            <button class="add-cart-btn" onclick="addToCart('Xiaomi Redmi Note 13', 54999, '📱')">Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-badge">Sale</span>
+                        📱
+                    </div>
+                    <div class="product-info">
+                        <h3>Infinix Note 40</h3>
+                        <p class="product-specs">8GB RAM • 256GB • 45W</p>
+                        <div class="product-price">
+                            <div>
+                                <span class="price">Rs. 42,999</span>
+                            </div>
+                            <button class="add-cart-btn" onclick="addToCart('Infinix Note 40', 42999, '📱')">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-20">
+                <a href="products.html" class="btn btn-primary">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Bilal Mobile Shop?</h2>
+                <p>Thousands of happy customers trust us every day</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-check-circle"></i></div>
+                    <h3>100% Genuine Products</h3>
+                    <p>Only original and authentic mobiles & accessories</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-tags"></i></div>
+                    <h3>Best Market Prices</h3>
+                    <p>Competitive rates with regular discounts & offers</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-user-cog"></i></div>
+                    <h3>Expert Repairing</h3>
+                    <p>Skilled technicians with years of experience</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Warranty Support</h3>
+                    <p>Proper warranty on products and repair services</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Customers Say</h2>
+                <p>Real reviews from real people</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Bilal Bhai ne mujhe best price pe Samsung S24 diya. Bilkul genuine aur service bhi zabardast!"</p>
+                    <div class="client-info">
+                        <div class="client-avatar">A</div>
+                        <div>
+                            <h4>Ahmed Khan</h4>
+                            <span>Lahore</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Phone ka screen change karwaya. 1 ghante mein ready. Quality aur price dono excellent."</p>
+                    <div class="client-info">
+                        <div class="client-avatar">S</div>
+                        <div>
+                            <h4>Sara Malik</h4>
+                            <span>Karachi</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Used iPhone liya tha with warranty. Bilkul new jaisa feel hota hai. Highly recommended!"</p>
+                    <div class="client-info">
+                        <div class="client-avatar">U</div>
+                        <div>
+                            <h4>Usmar Raza</h4>
+                            <span>Islamabad</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner">
+        <h2>Need Help Choosing a Phone?</h2>
+        <p>Our experts are ready to guide you — Call or WhatsApp now!</p>
+        <a href="https://wa.me/923001234567" target="_blank" class="btn btn-primary">
+            <i class="fab fa-whatsapp"></i> WhatsApp Now
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Bilal Mobile Shop</h3>
+                    <p>Your trusted partner for smartphones, accessories and expert mobile repairing services across Pakistan.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Products</a>
+                    <a href="services.html">Services</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div>
+                    <h3>Services</h3>
+                    <a href="services.html">Mobile Repairing</a>
+                    <a href="services.html">Screen Replacement</a>
+                    <a href="services.html">Battery Change</a>
+                    <a href="services.html">Software Issues</a>
+                </div>
+                <div>
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Main Market, Pakistan</p>
+                    <p><i class="fas fa-phone"></i> +92 300 1234567</p>
+                    <p><i class="fas fa-envelope"></i> info@bilalmobileshop.com</p>
+                    <p><i class="fas fa-clock"></i> Mon - Sun: 10AM - 10PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Bilal Mobile Shop. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="overlay"></div>
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button onclick="toggleCart()" style="background:none;border:none;color:white;font-size:1.3rem;cursor:pointer;">&times;</button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span>Rs. 0</span>
+            </div>
+            <button class="btn btn-primary" style="width:100%;" onclick="showToast('Checkout feature coming soon!')">Checkout</button>
+        </div>
+    </div>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/923001234567" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
